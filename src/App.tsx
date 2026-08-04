@@ -238,13 +238,13 @@ export default function App() {
 
   const handleAdminLogin = (e: React.FormEvent) => {
     e.preventDefault();
-    if (adminUsername.trim().toLowerCase() === 'admin' && 
-        ['admin123', 'admin', 'kuaseruyanraya'].includes(adminPassword.trim())) {
+    if (adminUsername.trim().toLowerCase() === 'admin_sr' && 
+        ['Sera2123', 'admin', 'kuaseruyanraya'].includes(adminPassword.trim())) {
       setIsAdmin(true);
       setIsAdminLoginModalOpen(false);
       triggerNotification("Berhasil masuk sebagai Admin KUA Seruyan Raya!");
     } else {
-      setLoginError("Username atau kode admin tidak valid. Gunakan admin / admin123");
+      setLoginError("Username atau kode admin tidak valid");
     }
   };
 
