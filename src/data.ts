@@ -13,7 +13,7 @@ export const DEFAULT_BERITA: BeritaItem[] = [
     title: "Kegiatan Bimbingan Perkawinan (Bimwin) Calon Pengantin di KUA Seruyan Raya",
     date: "01 Agustus 2026",
     category: "Kegiatan KUA",
-    image: "https://images.unsplash.com/photo-1577563908411-5077b6dc7624?auto=format&fit=crop&w=800&q=80",
+    image: "https://i.imgur.com/VA4SFdP.png",
     summary: "KUA Seruyan Raya kembali menyelenggarakan Bimbingan Perkawinan bagi calon pengantin guna mewujudkan keluarga sakinah, mawaddah, dan rahmah.",
     content: "Kantor Urusan Agama (KUA) Kecamatan Seruyan Raya sukses melaksanakan program Bimbingan Perkawinan (Bimwin) bagi para calon pengantin yang akan melangsungkan pernikahan. Kegiatan ini bertujuan memberikan pembekalan ilmu berumahtangga, pemahaman hak dan kewajiban suami istri, kesehatan reproduksi, serta upaya pencegahan stunting melalui sertifikasi Elsimil.\n\nKepala KUA Seruyan Raya menyampaikan bahwa bimbingan perkawinan merupakan langkah strategis dari Kementerian Agama agar pasangan calon pengantin memiliki kesiapan mental dan spiritual yang matang sebelum mengarungi kehidupan berumahtangga."
   },
@@ -22,7 +22,7 @@ export const DEFAULT_BERITA: BeritaItem[] = [
     title: "Sosialisasi Layanan Digital & Pendaftaran Nikah Online Melalui SIMKAH",
     date: "25 Juli 2026",
     category: "Layanan & Inovasi",
-    image: "https://images.unsplash.com/photo-1531403009284-440f080d1e12?auto=format&fit=crop&w=800&q=80",
+    image: "https://i.imgur.com/VA4SFdP.png",
     summary: "Kepala KUA Seruyan Raya mensosialisasikan kemudahan pendaftaran kehendak nikah secara online melalui situs SIMKAH Kementerian Agama RI.",
     content: "Dalam upaya meningkatkan mutu layanan kepada masyarakat, KUA Seruyan Raya terus mensosialisasikan pemanfaatan Sistem Informasi Manajemen Nikah (SIMKAH) Web yang dapat diakses melalui portal resmi simkah4.kemenag.go.id.\n\nMelalui layanan ini, masyarakat Kabupaten Seruyan khususnya Kecamatan Seruyan Raya dapat melakukan pendaftaran kehendak nikah dari rumah, mengecek ketersediaan jadwal penghulu, serta memantau status validasi berkas secara transparan, mudah, dan akuntabel."
   },
@@ -31,7 +31,7 @@ export const DEFAULT_BERITA: BeritaItem[] = [
     title: "Pelayanan Konsultasi Keluarga Sakinah dan Bimbingan Perwakafan",
     date: "15 Juli 2026",
     category: "Bimbingan Masyarakat",
-    image: "https://images.unsplash.com/photo-1542744173-8e7e53415bb0?auto=format&fit=crop&w=800&q=80",
+    image: "https://i.imgur.com/VA4SFdP.png",
     summary: "KUA Seruyan Raya membuka layanan konsultasi keluarga sakinah serta bimbingan perwakafan tanah bagi masyarakat di Kabupaten Seruyan.",
     content: "Selain pelayanan pernikahan dan rujuk, KUA Seruyan Raya juga aktif melayani masyarakat dalam bidang bimbingan keluarga sakinah, konsultasi keagamaan, serta pengurusan Akta Ikrar Wakaf (AIW).\n\nMasyarakat yang ingin mengikrarkan tanah wakaf untuk masjid, musala, sarana pendidikan, maupun kepentingan umat lainnya dapat berkonsultasi langsung di Kantor KUA Seruyan Raya tanpa dipungut biaya (gratis)."
   }
