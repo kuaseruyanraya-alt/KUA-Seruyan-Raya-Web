@@ -1756,8 +1756,8 @@ export default function App() {
                 <div className="bg-emerald-50/80 border border-emerald-200 rounded-2xl p-3.5 text-xs text-emerald-900 font-medium flex items-start gap-2.5">
                   <Info className="w-4 h-4 text-primary shrink-0 mt-0.5" />
                   <div>
-                    <span className="font-bold block text-primary">Info Kredensial Default:</span>
-                    <span>Username: <b>admin</b> | Kode Admin: <b>admin123</b></span>
+                    <span className="font-bold block text-primary">Fitur Khusus Admin KUA</span>
+                    <span><b>Perhatian!</b> Fitur ini khusus admin KUA Seruyan Raya</span>
                   </div>
                 </div>
 
@@ -1769,7 +1769,7 @@ export default function App() {
                     <User className="w-4 h-4 absolute left-3.5 top-1/2 -translate-y-1/2 text-slate-400" />
                     <input 
                       type="text"
-                      placeholder="admin"
+                      placeholder="adminkua"
                       value={adminUsername}
                       onChange={(e) => setAdminUsername(e.target.value)}
                       required
