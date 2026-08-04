@@ -93,7 +93,7 @@ export const FORMULIR_LINKS = [
     description: 'Formulir pendaftaran dan pengajuan berkas kehendak nikah secara online ke KUA Seruyan Raya.',
     icon: FileText,
     badge: 'Google Form Resmi',
-    url: 'https://docs.google.com/forms/d/e/1FAIpQLSfRGCx63iJ-Jy_An64wYI6Ebru4zN7Cb4Kv8XqF0WpuX7Kt4A/viewform?usp=sharing&ouid=107291441874551925405'
+    url: 'https://forms.gle/eFvSCQGddEmq3n8L9'
   },
   {
     id: 'pemeriksaan-catin-puskesmas',
