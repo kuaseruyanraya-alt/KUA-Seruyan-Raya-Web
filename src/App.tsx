@@ -1883,7 +1883,10 @@ export default function App() {
                       <option value="Kegiatan KUA">Kegiatan KUA</option>
                       <option value="Layanan & Inovasi">Layanan &amp; Inovasi</option>
                       <option value="Bimbingan Masyarakat">Bimbingan Masyarakat</option>
+                      <option value="Ucapan Hari Peringatan">Ucapan Hari Peringatan</option>
+                      <option value="Bimbingan Perkawinan">Bimbingan Perkawinan</option>
                       <option value="Pengumuman KUA">Pengumuman KUA</option>
+                      <option value="Artikel">Artikel</option>
                       <option value="Artikel Agama">Artikel Agama</option>
                     </select>
                   </div>
