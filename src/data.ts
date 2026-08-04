@@ -68,7 +68,7 @@ export const DATA_LAYANAN: LayananItem[] = [
     icon: "HeartPulse",
     syarat: `
       <ul class="list-disc pl-5 space-y-2">
-        <li>Masing-masing Calon Suami & Calon Istri Melampirkan Surat Pengantar Nikah (N1, N2, N3, N4, N5, N6) dari Kantor Desa, Sesuai Alamat KTP dan KK, Dan Ditanda Tangani Kelurahan atau Kepala Desa.</li>
+        <li>Masing-masing Calon Suami & Calon Istri Melampirkan Surat Pengantar Nikah (N1-N4 / N5, N6) dari Kantor Desa, Sesuai Alamat KTP dan KK, dan ditanda tangani Kelurahan atau Kepala Desa.</li>
         <li>Fotocopy KTP Elektronik Calon Suami & Calon Istri.</li>
         <li>Fotocopy KK (Kartu Keluarga) Calon Suami & Calon Istri.</li>
         <li>Fotocopy KTP Bapak dan Ibu dari Calon Suami dan Calon Istri.</li>
@@ -92,18 +92,20 @@ export const DATA_LAYANAN: LayananItem[] = [
       <ul class="list-disc pl-5 space-y-2">
         <li>Melampirkan Surat Dispensasi dari Kecamatan apabila mendaftar kurang dari 10 hari kerja dari tanggal akad nikah.</li>
         <li>Surat Keterangan Belum Menikah dari Desa/Lurah setempat.</li>
-        <li>Surat Keterangan Izin Wali / Taukil Wali Nikah (<span class="italic text-amber-600">jika Wali Nasab tidak bisa hadir secara fisik pada akad</span>).</li>
+        <li>Surat Keterangan Izin Wali / Taukil Wali Nikah, <span class="italic text-amber-600">(jika Wali Nasab tidak bisa hadir secara fisik pada akad)</span>.</li>
         <li>Melampirkan Surat Dispensasi / Izin menikah dari Pengadilan Agama, apabila usia calon suami atau calon istri belum mencukupi batas minimal undang-undang (19 tahun).</li>
-        <li>Melampirkan Surat Keterangan Kematian (N6) yang Asli dari Kantor Dinas Catatan Sipil atau Kantor Desa, apabila Suami/Istri terdahulu meninggal dunia (status Duda/Janda Mati).</li>
+        <li>Melampirkan Surat Keterangan Kematian (N6) dari Kantor Desa dan Kutipan Akta Kematian yang Asli dari Kantor Dinas Catatan Sipil, apabila Suami/Istri terdahulu meninggal dunia (status Duda/Janda Mati).</li>
         <li>Melampirkan Akta Cerai asli dari Pengadilan Agama, apabila berstatus Duda atau Janda Cerai Hidup.</li>
         <li>Melampirkan Surat Izin dari Atasan atau Kesatuan bagi catin berstatus anggota TNI/POLRI.</li>
-        <li>Fotocopy Piagam masuk Agama Islam bagi Calon Pengantin yang Mualaf.</li>
+        <li>Perubahan status Agama pada KK dan KTP di Kantor Dinas Catatan Sipil bagi Catin Yang Mualaf.</li>
       </ul>
     `,
     prosedur: `
       <ol class="list-decimal pl-5 space-y-2">
         <li>Pastikan seluruh berkas persyaratan telah lengkap, ditandatangani, dan dimasukkan ke dalam <strong>Map Hijau</strong>.</li>
-        <li>Calon pengantin dan Wali datang langsung ke kantor KUA Seruyan Raya membawa berkas persyaratan fisik tersebut pada hari dan jam kerja (disarankan maksimal 15 hari kerja sebelum akad nikah).</li>
+        <li>Calon Pengantin dapat mengisi formulir pendaftaran untuk memastikan keabsahan data saat pemeriksaan nikah <a href="https://docs.google.com/forms/d/e/1FAIpQLSds3PwxzLhFvNwS0By8vfSPN6VvgbMSQSHisJFfzz7ssJlQ-Q/viewform?usp=sharing&ouid=107291441874551925405" target="_blank" rel="noopener noreferrer" style="color: #2563eb; text-decoration: underline;">Formulir Pendaftaran</a>.</li>
+        <li>Calon Pengantin bisa mendaftar secara online melalui portal resmi <a href="https://simkah4.kemenag.go.id/" target="_blank" rel="noopener noreferrer" style="color: #2563eb; text-decoration: underline;">simkah4.kemenag.go.id</a>.</li>
+        <li>Calon pengantin laki-laki dan perempuan serta Wali datang langsung ke kantor KUA Seruyan Raya membawa berkas persyaratan fisik tersebut pada hari dan jam kerja (disarankan maksimal 15 hari kerja sebelum akad nikah).</li>
         <li>Setiba di KUA, silakan mengisi Buku Tamu digital/manual yang disediakan.</li>
         <li>Pemeriksaan Pernikahan (Verifikasi Dokumen) terhadap calon suami, calon istri, dan wali nikah oleh Penghulu KUA Kecamatan Seruyan Raya.</li>
         <li>Mengikuti program Bimbingan Perkawinan (Binwin) sesuai jadwal yang telah ditentukan oleh pelaksana KUA.</li>
@@ -137,7 +139,7 @@ export const DATA_LAYANAN: LayananItem[] = [
     icon: "FileShield",
     syarat: `
       <ul class="list-disc pl-5 space-y-2">
-        <li>Pemohon melampirkan Persyaratan Nikah lengkap dari Kantor Desa asal di wilayah Kecamatan Seruyan Raya (N1, N2, N3, N4, N5, N6) yang ditandatangani Kepala Desa atau Lurah.</li>
+        <li>Pemohon melampirkan Persyaratan Nikah lengkap dari Kantor Desa asal di wilayah Kecamatan Seruyan Raya (N1, N2, N3, N4, / N5, N6) yang ditandatangani Kepala Desa atau Lurah.</li>
         <li>Fotocopy KTP Elektronik Pemohon dan Calon Pasangan.</li>
         <li>Fotocopy Kartu Keluarga (KK) Pemohon dan Calon Pasangan.</li>
         <li>Mencatat dengan jelas di kertas alamat lengkap lokasi KUA tujuan pernikahan:
@@ -151,8 +153,8 @@ export const DATA_LAYANAN: LayananItem[] = [
     `,
     syarat_khusus: `
       <ul class="list-disc pl-5 space-y-2">
-        <li>Melampirkan Surat Keterangan Kematian (N6) yang asli/fotocopy dari Dinas Dukcapil atau Kantor Desa jika pemohon berstatus cerai mati.</li>
-        <li>Melampirkan Akta Cerai asli dari Pengadilan Agama jika berstatus cerai hidup.</li>
+        <li>Melampirkan Surat Keterangan Kematian (N6) yang asli dari desa / fotocopy atau Kutipan Akta Kematian dari Dinas Dukcapil jika pemohon berstatus cerai mati.</li>
+        <li>Melampirkan Akta Cerai asli / fotocopy dari Pengadilan Agama jika berstatus cerai hidup.</li>
         <li>Melampirkan Surat Izin dari atasan/kesatuan bagi pemohon yang merupakan anggota aktif TNI/POLRI.</li>
       </ul>
     `,
@@ -160,16 +162,16 @@ export const DATA_LAYANAN: LayananItem[] = [
       <ol class="list-decimal pl-5 space-y-2">
         <li>Pastikan semua berkas persyaratan dari desa sudah lengkap, bertandatangan, dan dimasukkan ke dalam map rapi.</li>
         <li>Datang ke Kantor KUA Kecamatan Seruyan Raya pada hari kerja (Senin - Jumat) sebelum pukul 15.00 WIB.</li>
-        <li>Mengisi buku kunjungan layanan di KUA.</li>
+        <li>Mengisi Buku Kunjungan / Buku Tamu layanan di KUA.</li>
         <li>Menyerahkan berkas ke petugas layanan untuk diverifikasi keaslian dan kelengkapannya.</li>
         <li>Petugas memproses dan mencetak Surat Rekomendasi Nikah resmi yang ditandatangani Kepala KUA untuk dibawa ke KUA tujuan nikah.</li>
       </ol>
     `,
-    biaya: "Rp 0 (Gratis) - Seluruh proses pembuatan surat rekomendasi nikah di KUA Seruyan Raya sama sekali tidak dipungut biaya apapun.",
+    biaya: "",
     faq: [
       {
         q: "Apakah calon pengantin pria wajib mengurus surat rekomendasi nikah?",
-        a: "Ya, apabila calon pengantin pria bertempat tinggal di Seruyan Raya namun akan melaksanakan akad nikah di luar wilayah Kecamatan Seruyan Raya (misalnya di kediaman mempelai wanita di kecamatan atau kota lain)."
+        a: "Ya, apabila calon pengantin bertempat tinggal di Seruyan Raya namun akan melaksanakan akad nikah di luar wilayah Kecamatan Seruyan Raya (misalnya di kediaman mempelai wanita / pria di kecamatan atau kota lain)."
       },
       {
         q: "Berapa lama masa berlaku Surat Rekomendasi Nikah?",
@@ -189,26 +191,27 @@ export const DATA_LAYANAN: LayananItem[] = [
     syarat: `
       <ul class="list-disc pl-5 space-y-2">
         <li>Fotocopy KTP Elektronik Wali Nikah yang sah.</li>
-        <li>Fotocopy KTP Elektronik Calon Pengantin Wanita dan Calon Pengantin Pria.</li>
+        <li>Fotocopy KTP Elektronik Calon Pengantin Wanita.</li>
+        <li>Fotocopy KTP Elektronik Calon Pengantin Pria Lengkap dengan catatan Nama Ayah Kandungnya.</li>
         <li>Fotocopy Kartu Keluarga (KK) dan Akta Kelahiran Calon Pengantin Wanita (untuk memverifikasi urutan kedudukan wali nasab).</li>
-        <li>Menyiapkan 1 (satu) lembar Meterai Rp 10.000 untuk surat pernyataan pelimpahan.</li>
+        <li>Fotocopy KTP Elektronik 2 Orang Saksi.</li>
       </ul>
     `,
     syarat_khusus: `
       <ul class="list-disc pl-5 space-y-2">
         <li>Surat keterangan tertulis alasan berhalangan hadir dari instansi berwenang/Desa, apabila Wali berada di tempat yang sangat jauh (luar kota/luar pulau/luar negeri) atau sakit parah.</li>
-        <li>Jika Wali berada di luar kota dan tidak bisa datang sama sekali, maka wajib mengurus Surat Taukil Wali dari KUA domisili Wali berada terlebih dahulu.</li>
+        <li>Menyiapkan 1 (satu) lembar Meterai Rp 10.000 untuk surat pernyataan pelimpahan.</li>
       </ul>
     `,
     prosedur: `
       <ol class="list-decimal pl-5 space-y-2">
-        <li>Wali nasab yang sah bersama calon pengantin wanita mendatangi Kantor KUA Seruyan Raya membawa berkas persyaratan.</li>
+        <li>Wali nasab yang sah bersama calon pengantin wanita mendatangi Kantor KUA Seruyan Raya membawa berkas persyaratan lengakap.</li>
         <li>Wali menyatakan kehendak untuk melimpahkan wewenang wali nikah kepada Penghulu/Kepala KUA secara lisan dan tertulis.</li>
         <li>Kepala KUA melakukan pemeriksaan identitas Wali serta kesesuaian hubungan nasab.</li>
-        <li>Wali menandatangani Akta/Surat Pernyataan Taukil Wali Nikah di hadapan Kepala KUA/Penghulu dan saksi-saksi.</li>
+        <li>Wali menandatangani Akta/Surat Pernyataan Taukil Wali Nikah di hadapan Kepala KUA/Penghulu dan 2 orang saksi.</li>
       </ol>
     `,
-    biaya: "Rp 0 (Gratis) - Layanan ikrar dan administrasi Taukil Wali Nikah di kantor KUA tidak dipungut biaya.",
+    biaya: "",
     faq: [
       {
         q: "Kapan Taukil Wali Nikah ini wajib dilakukan?",
@@ -231,12 +234,13 @@ export const DATA_LAYANAN: LayananItem[] = [
         <li>Membawa fisik Buku Nikah yang rusak (jika statusnya Buku Nikah Rusak).</li>
         <li>Fotocopy KTP Elektronik Suami & Istri.</li>
         <li>Fotocopy Kartu Keluarga (KK) Suami & Istri.</li>
-        <li>Pas Foto berwarna terbaru Suami & Istri ukuran 2x3 dengan latar belakang <strong>warna biru</strong> (masing-masing 2 lembar).</li>
+        <li>Fotocopy KTP & Kartu Keluarga (KK) Wali Nikah.</li>
+        <li>Pas Foto berwarna terbaru Suami & Istri ukuran 2x3 dengan latar belakang <strong>warna biru</strong> (masing-masing 3 atau 4 lembar).</li>
       </ul>
     `,
     syarat_khusus: `
       <ul class="list-disc pl-5 space-y-2">
-        <li>Sangat disarankan melampirkan fotocopy Buku Nikah terdahulu atau mencatat nomor akta nikah dan tanggal pernikahan untuk memudahkan pencarian data pada buku register KUA Seruyan Raya.</li>
+        <li>Sangat disarankan melampirkan fotocopy Buku Nikah terdahulu atau mencatat nomor akta nikah, tanggal pernikahan dan maskawin/mahar pernikahan untuk memudahkan pencarian data pada buku register KUA Seruyan Raya.</li>
       </ul>
     `,
     prosedur: `
@@ -247,7 +251,7 @@ export const DATA_LAYANAN: LayananItem[] = [
         <li>Kepala KUA menandatangani Duplikat Buku Nikah pengganti tersebut dan diserahkan kepada pemohon.</li>
       </ol>
     `,
-    biaya: "Rp 0 (Gratis) - Berdasarkan peraturan Kementerian Agama, penerbitan Duplikat Buku Nikah karena hilang atau rusak tidak dikenakan biaya sama sekali.",
+    biaya: "",
     faq: [
       {
         q: "Apakah bisa mengurus Duplikat Buku Nikah jika dahulu menikahnya di KUA luar daerah?",
@@ -267,7 +271,7 @@ export const DATA_LAYANAN: LayananItem[] = [
     syarat: `
       <ul class="list-disc pl-5 space-y-2">
         <li>Membawa dokumen <strong>Buku Nikah Asli</strong> (Suami dan Istri).</li>
-        <li>Fotocopy Buku Nikah lembar halaman pertama, lembar foto, dan halaman data akad (biasanya sebanyak 5 - 10 lembar sesuai kebutuhan).</li>
+        <li>Fotocopy Buku Nikah lembar halaman pertama (yang ada lembar foto) dan halaman yang berisi data suami-istri (biasanya sebanyak 5 - 10 lembar sesuai kebutuhan).</li>
         <li>Fotocopy KTP Pemohon yang masih berlaku.</li>
       </ul>
     `,
@@ -285,7 +289,7 @@ export const DATA_LAYANAN: LayananItem[] = [
         <li>Petugas membubuhkan cap basah legalisasi, nomor legalisir, dan Kepala KUA membubuhkan tanda tangan resmi pada lembar fotocopy Buku Nikah.</li>
       </ol>
     `,
-    biaya: "Rp 0 (Gratis) - Pelayanan legalisasi dokumen pernikahan tidak dipungut biaya apapun.",
+    biaya: "",
     faq: [
       {
         q: "Berapa lama proses legalisasi Buku Nikah di KUA?",
@@ -304,15 +308,16 @@ export const DATA_LAYANAN: LayananItem[] = [
     icon: "ScaleBalanced",
     syarat: `
       <ul class="list-disc pl-5 space-y-2">
-        <li>Membawa <strong>Salinan Penetapan/Putusan Itsbat Nikah</strong> yang asli dari Pengadilan Agama setempat.</li>
+        <li>Membawa <strong>Salinan Penetapan atau Putusan Itsbat Nikah</strong> yang asli dari Pengadilan Agama setempat.</li>
         <li>Fotocopy KTP Elektronik Suami & Istri.</li>
         <li>Fotocopy Kartu Keluarga (KK) Suami & Istri yang terbaru.</li>
+        <li>Fotocopy KTP & Kartu Keluarga (KK) Wali Nikah.</li>
         <li>Pas Foto berwarna terbaru Suami & Istri ukuran 2x3 (3 lembar) dan ukuran 4x6 (2 lembar) berlatar belakang <strong>warna biru</strong>.</li>
       </ul>
     `,
     syarat_khusus: `
       <ul class="list-disc pl-5 space-y-2">
-        <li>Melampirkan surat keterangan pengantar dari Desa/Lurah setempat mengenai data perkawinan pemohon.</li>
+        <li>Melampirkan surat keterangan pengantar dari Desa/Lurah setempat mengenai data perkawinan pemohon (Model N3).</li>
       </ul>
     `,
     prosedur: `
@@ -323,7 +328,7 @@ export const DATA_LAYANAN: LayananItem[] = [
         <li>Pemrosesan dan penerbitan Buku Nikah resmi Kementerian Agama RI untuk pasangan suami istri tersebut.</li>
       </ol>
     `,
-    biaya: "Rp 0 (Gratis) - Penerbitan Buku Nikah hasil Itsbat Perkawinan berdasarkan ketetapan Pengadilan Agama tidak dipungut biaya.",
+    biaya: "",
     faq: [
       {
         q: "Apakah Itsbat Nikah itu?",
@@ -346,6 +351,7 @@ export const DATA_LAYANAN: LayananItem[] = [
         <li>Melampirkan Surat Keterangan Pengantar Rujuk (Model R) yang dikeluarkan oleh Kepala Desa atau Lurah setempat.</li>
         <li>Fotocopy KTP Elektronik Suami dan Istri.</li>
         <li>Fotocopy Kartu Keluarga (KK) Suami dan Istri.</li>
+        <li>Fotocopy KTP Elektronik 2 Orang Saksi.</li>
         <li>Pas Foto berwarna terbaru Suami & Istri ukuran 2x3 (3 lembar) berlatar belakang <strong>warna biru</strong>.</li>
       </ul>
     `,
@@ -363,7 +369,7 @@ export const DATA_LAYANAN: LayananItem[] = [
         <li>KUA menerbitkan Kutipan Buku Pendaftaran Rujuk dan mengembalikan status pernikahan secara hukum negara.</li>
       </ol>
     `,
-    biaya: "Rp 0 (Gratis) - Seluruh proses pencatatan rujuk yang dilakukan di kantor KUA tidak dikenakan biaya PNBP.",
+    biaya: "",
     faq: [
       {
         q: "Bagaimana jika masa iddah istri telah habis sebelum sempat mendaftar rujuk?",
