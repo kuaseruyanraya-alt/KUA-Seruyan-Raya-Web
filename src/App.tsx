@@ -986,12 +986,13 @@ export default function App() {
                   <div className="mt-10 bg-emerald-50/60 border border-emerald-100 rounded-2xl p-5 flex flex-col md:flex-row items-center gap-4 justify-between shadow-sm">
                     <div className="flex items-center gap-3">
                       <div className="bg-primary/15 p-2.5 rounded-xl text-primary shrink-0">
-                        <Sparkles className="w-5 h-5 text-primary animate-pulse" />
+                        <img src="https://i.imgur.com/IhjTLvm.png" alt="Database" className="w-8 h-8 text-primary animate-pulse" />
                       </div>
                       <div>
-                        <h4 className="font-display font-black text-slate-800 text-sm md:text-base">Seluruh Layanan Resmi KUA Rp 0,- (Gratis)</h4>
+                        <h4 className="font-display font-black text-slate-800 text-sm md:text-base">Biaya Pernikahan Diluar Kantor / Dibalai</h4>
                         <p className="text-xs text-slate-500 leading-relaxed font-medium">
-                          Pernikahan di dalam Kantor KUA pada Hari & Jam Kerja adalah tanpa dipungut biaya. Biaya PNBP nikah di luar kantor/jam kerja adalah Rp 600.000 disetor langsung ke kas negara melalui bank.
+                          Pernikahan di dalam Kantor KUA pada Hari & Jam Kerja adalah tanpa dipungut biaya (Gratis Rp.0). <br />
+                          Biaya PNBP nikah di luar kantor/jam kerja adalah Rp 600.000 disetor langsung ke kas negara melalui bank.
                         </p>
                       </div>
                     </div>
@@ -1444,8 +1445,8 @@ export default function App() {
                 
                 {/* Cost Flag */}
                 <div className="bg-secondary/20 text-primary border border-secondary/40 rounded-2xl px-5 py-3 text-center shrink-0 w-full md:w-auto">
-                  <span className="block text-[10px] font-mono uppercase tracking-wider text-primary font-black">Biaya Layanan Resmi</span>
-                  <span className="font-display font-extrabold text-sm md:text-base">Gratis (Rp 0,-) di Kantor KUA</span>
+                  <span className="block text-[12px] font-mono uppercase tracking-wider text-primary font-black">Biaya Layanan Resmi Gratis Rp.0</span>
+                  <span className="font-display font-extrabold text-sm md:text-base">Layanan KUA Seruyan Raya</span>
                 </div>
               </div>
 
