@@ -721,7 +721,7 @@ export default function App() {
                     rel="noopener noreferrer"
                     className="bg-[#25D366] hover:bg-[#1ebd59] text-white font-bold text-xs px-3.5 py-2 rounded-xl flex items-center gap-2 shadow-sm transition"
                   >
-                    <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="WA" className="w-4 h-4 filter invert" />
+                    <img src="https://i.imgur.com/EubUn6o.png" alt="WA" className="w-4 h-4" />
                     <span>WhatsApp</span>
                   </a>
 
@@ -731,6 +731,7 @@ export default function App() {
                     rel="noopener noreferrer"
                     className="bg-[#1877F2] hover:bg-[#0f64d2] text-white font-bold text-xs px-3.5 py-2 rounded-xl flex items-center gap-2 shadow-sm transition"
                   >
+                    <img src="https://i.imgur.com/zIEkSKF.png" alt="FB" className="w-4 h-4" />
                     <span>Facebook</span>
                   </a>
 
@@ -835,16 +836,13 @@ export default function App() {
                     <div className="relative flex flex-col md:flex-row items-center gap-6 md:gap-8">
                       <div className="bg-white p-4 rounded-2xl border-2 border-secondary shadow-xl shrink-0 self-center hover:scale-105 transition-transform duration-300">
                         <img 
-                          src="https://bimaskatolik.kemenag.go.id/sample/logo.png" 
+                          src="https://i.imgur.com/6TxL5YX.png" 
                           className="w-16 h-16 md:w-20 md:h-20 object-contain filter drop-shadow-md" 
                           alt="Logo Kemenag"
                           referrerPolicy="no-referrer"
                         />
                       </div>
                       <div className="text-center md:text-left flex-grow">
-                        <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-emerald-950/80 text-secondary font-mono text-[10px] uppercase tracking-wider border border-secondary/30 mb-3 font-semibold">
-                          <Sparkles className="w-3 h-3 text-secondary" /> Portal Pelayanan Publik Resmi
-                        </span>
                         <h1 className="font-display font-extrabold text-2xl md:text-3xl lg:text-4xl tracking-tight leading-tight mb-2 text-white">
                           Kantor Urusan Agama Kecamatan Seruyan Raya
                         </h1>
@@ -1013,7 +1011,7 @@ export default function App() {
                                 Berita &amp; Kegiatan
                               </h2>
                               <p className="text-xs text-emerald-700 font-semibold flex items-center gap-1.5 mt-0.5">
-                                <Cloud className="w-3.5 h-3.5 text-emerald-600 animate-pulse" />
+                                <<img src="https://i.imgur.com/W2H4VPy.png" alt="Database" className="w-3.5 h-3.5 text-emerald-600 animate-pulse" />
                                 <span>Seputar KUA Seruyan Raya</span>
                               </p>
                             </div>
