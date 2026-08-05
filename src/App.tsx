@@ -1011,7 +1011,7 @@ export default function App() {
                                 Berita &amp; Kegiatan
                               </h2>
                               <p className="text-xs text-emerald-700 font-semibold flex items-center gap-1.5 mt-0.5">
-                                <<img src="https://i.imgur.com/W2H4VPy.png" alt="Database" className="w-3.5 h-3.5 text-emerald-600 animate-pulse" />
+                                <img src="https://i.imgur.com/W2H4VPy.png" alt="Database" className="w-3.5 h-3.5 text-emerald-600 animate-pulse" />
                                 <span>Seputar KUA Seruyan Raya</span>
                               </p>
                             </div>
