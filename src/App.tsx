@@ -1596,7 +1596,7 @@ export default function App() {
               Sistem Informasi Pelayanan & Persyaratan Nikah Digital Utama
             </div>
             <div className="text-[10px] text-secondary/80 mt-1.5 tracking-wider uppercase font-mono font-bold">
-              Kementerian Agama Republik Indonesia &copy; 2026
+              Kantor Urusan Agama Kecamatan Seruyan Raya &copy; 2026
             </div>
           </div>
 
